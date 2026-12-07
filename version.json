@@ -1,6 +1,6 @@
 {
   "latest_version": "1.1.0",
-  "download_url": "https://github.com/jono280186/reels-bulk-downloader-pro/blob/27950d29dfcaeed20e2c75a67044185922a2c3a6/version.json",
+  "download_url": "https://raw.githubusercontent.com/jono280186/reels-bulk-downloader-pro/main/version.json",
   "changelog": "- Uji coba auto-update ke v1.1.0",
   "mandatory": false
 }
