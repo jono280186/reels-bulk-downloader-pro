@@ -1,0 +1,6 @@
+{
+  "latest_version": "1.1.0",
+  "download_url": "https://github.com/USERNAME_ANDA/reels-bulk-downloader-pro/releases/download/v1.1.0/ReelsBulkDownloaderPro.exe",
+  "changelog": "- Perbaikan stabilitas scraper & unduhan\n- Pembaruan antarmuka lisensi Pro",
+  "mandatory": false
+}
